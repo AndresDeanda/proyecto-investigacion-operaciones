@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Investigación de Operaciones</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor">
+      <p class="sobrelinea">PROYECTO ACADÉMICO</p>
+      <h1>Investigación de Operaciones</h1>
+      <p>Herramientas para resolver problemas de programación lineal, transporte y asignación.</p>
+    </div>
+  </header>
+
+  <main class="contenedor principal">
+    <section class="panel">
+      <div class="fila-titulo">
+        <div>
+          <h2>Selecciona un método</h2>
+          <p class="ayuda">El formulario cambia según el método elegido.</p>
+        </div>
+        <label class="selector-metodo">
+          <span>Método</span>
+          <select id="metodo">
+            <option value="simplex">Simplex — Maximización</option>
+            <option value="noroeste">Transporte — Esquina Noroeste</option>
+            <option value="minimo">Transporte — Costo Mínimo</option>
+            <option value="hungaro">Asignación — Húngaro</option>
+          </select>
+        </label>
+      </div>
+      <div id="formulario"></div>
+      <div class="acciones">
+        <button id="calcular" class="principal-btn">Calcular</button>
+        <button id="limpiar" class="secundario-btn">Limpiar</button>
+      </div>
+    </section>
+
+    <section class="panel resultado-panel">
+      <div class="fila-titulo">
+        <div>
+          <h2>Resultado</h2>
+          <p class="ayuda">Los resultados aparecerán en esta sección.</p>
+        </div>
+      </div>
+      <div id="resultado" class="resultado-vacio">Todavía no se ha realizado ningún cálculo.</div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor">Sistema de Investigación de Operaciones · Proyecto académico</div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
